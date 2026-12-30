@@ -23,9 +23,12 @@ mean and variance of the computed function values.
  If any Error, correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
+<img width="585" height="840" alt="image" src="https://github.com/user-attachments/assets/3898f5b8-dc8a-4d2a-8c88-eeebf2567314" />
 
 
-# TABULATION 
+# OUTPUT
+<img width="367" height="245" alt="image" src="https://github.com/user-attachments/assets/394f77d4-9cb5-418e-81dc-31bc23d40ecc" />
 
 
 # RESULT 
+Thus, the Mean, Variance, Cross correlation was successfully simulated and verified using Scilab.
